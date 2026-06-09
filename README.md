@@ -6,6 +6,8 @@ This is a small, no-build static landing page for **My Dance Record** that is re
 
 The page gives mobile visitors a fast redirect to the correct app store while keeping a polished fallback landing page for desktop and unknown devices.
 
+It also includes a static privacy policy at [`privacy/index.html`](./privacy/index.html), covering local app data, purchases, backups, exports and the optional Teacher Review backend.
+
 ## How the redirect works
 
 - On page load, `script.js` checks the visitor device type from the browser user agent.
@@ -34,6 +36,7 @@ You should also update the matching anchor links in [`index.html`](./index.html)
    - `index.html`
    - `styles.css`
    - `script.js`
+   - `privacy/index.html`
    - `README.md`
 3. In GitHub, open the repository settings.
 4. Go to **Pages**.
